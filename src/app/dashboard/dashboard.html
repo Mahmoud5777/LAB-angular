@@ -22,7 +22,7 @@
 <mat-card appearance="outlined">
   <mat-card-header>
     <mat-card-title>Events</mat-card-title>
-    <mat-card-subtitle>0</mat-card-subtitle>
+    <mat-card-subtitle>{{ Nb_Events }}</mat-card-subtitle>
   </mat-card-header>
 </mat-card>
 
@@ -35,3 +35,24 @@
     >
   </canvas>
 </div>
+
+<div class="chart-wrapper">
+  <canvas baseChart
+        [type]="'bar'"
+    [datasets]="chartDatabar"
+    [labels]="chartLabelsbar"
+    [options]="chartOptions"
+    >
+  </canvas>
+</div>
+
+<div class="chart-wrapper">
+  <canvas baseChart
+        [type]="'line'"
+    [datasets]="chartDataline"
+    [labels]="chartLabelsline"
+    [options]="chartOptions"
+    >
+  </canvas>
+</div>
+
